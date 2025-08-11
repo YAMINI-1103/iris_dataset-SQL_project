@@ -1,0 +1,4 @@
+species,avg_sepal,min_sepal,max_sepal
+Iris-setosa,5.010416666666667,4.3,5.8
+Iris-versicolor,5.935999975204468,4.9,7
+Iris-virginica,6.604081630706787,4.9,7.9
